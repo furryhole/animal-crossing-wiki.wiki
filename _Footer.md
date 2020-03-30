@@ -1,0 +1,1 @@
+Did we mess something up? Hit us up on [Discord](https://discord.gg/xqz2Eb8) and let us know in `#animal-crossing`.
