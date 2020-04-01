@@ -1,1 +1,1 @@
-See [this spreadsheet](https://docs.google.com/spreadsheets/d/1vEXpLNKJNeDm8P-G22DhoJvGnNSYJz8R7N5Q36Pjcoo/edit#gid=0) for our stalk market price logs. We are trying to find out if there is a pattern to the stalk market prices or not.
+See [this spreadsheet](https://docs.google.com/spreadsheets/d/1mvbkPQK-x9OQQMnp86D0yqdWKpOGVq-fgtrtdKMqfX4/edit#gid=1017458921) for our stalk market price logs. We are trying to find out if there is a pattern to the stalk market prices or not.
